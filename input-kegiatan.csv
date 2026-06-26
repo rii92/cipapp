@@ -1,0 +1,2 @@
+skpid,rkid,kegiatan,tanggal,tanggalselesai,progres,capaian,datadukung,iscapaianskp,status
+1311818,14093774,Melakukan pembaruan (maintenance) data mitra pada sistem Ogemas.,2026-02-01,2026-02-28,100,"Berhasil memperbarui data pada tabel mitras di database ogemassw_ogemas, mencakup detail NIK, posisi (pendataan/pengolahan), serta alamat lengkap hingga tingkat dusun. sudah dikerjakan dengan akurat dan tepat waktu",https://drive.google.com/open?id=1u8t-CjVNA410iiJOQsgwBofSxIlf_CkF&usp=drive_fs,1,TRUE
